@@ -1,0 +1,13 @@
+{
+  "id": "notif_001",
+  "title": "Order Ready",
+  "message": "Your order is ready",
+  "sender": "system",
+  "targetUserId": "user123",
+
+  "status": "SENT",
+
+  "sentAt": "2026-01-29T10:00:00Z",
+  "deliveredAt": null,
+  "readAt": null
+}
